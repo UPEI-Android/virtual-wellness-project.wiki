@@ -18,3 +18,5 @@ ONCE AGAIN, IN EXCRUCIATINGLY LARGE LETTERS WITH GLITTER TO DRIVE THIS POINT HOM
 
 
 I didn't spend an ungodly number of hours deploying this site and doing work in parallel for you to ignore it. Also Bill might be very disappointed if you don't maintain the deployed site. If you want to change how it's deployed, all good and fine, but reading the documentation can help you learn about some serious and I really do mean this, serious notices, how to deploy this anywhere else, our domain name and email servers, our DNS records, etc etc. All of those, You can find them over there.
+
+- Nikki, the person who did all the deployment work.
