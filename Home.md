@@ -1,1 +1,0 @@
-Here lies the documentation of the Virtual Wellness App
