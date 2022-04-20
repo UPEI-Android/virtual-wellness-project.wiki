@@ -25,35 +25,37 @@ The following is an example of that in the CreateTreatment component.
 <img width="521" alt="Screenshot 2022-04-19 at 9 17 16 PM" src="https://user-images.githubusercontent.com/71022432/164121681-211ded28-797e-4e89-b1ae-c8bf234f2abd.png">
 
 The structure is as follows:
-`import .....{}
-function componentName (props){
-/* any declarations of state or variables */
- function internalFunctionName1(param){
-/* maybe a return statement or whatever it is doing */
-}
- function internalFunctionName2(param){
-/* maybe a return statement or whatever it is doing */
-}
-return (
-/* this is where the data for the component is put together in what you actually want to be rendered using your classic html*/
-)}
-const mapStateToProps = state => {
-  return {
-      dataName: state.dataToPass
-  }
-}
-const mapDispatchToProps = dispatch =>{
-    return {
-        getSomething: () => dispatch(getSomething()),
-    }
-}
-export default connect(mapStateToProps,mapDispatchToProps)(ComponentName)
+`
+    import .....{}
+    function componentName (props){
+        /* any declarations of state or variables */
+        function internalFunctionName1(param){
+        /* maybe a return statement or whatever it is doing */
+        }
+         function internalFunctionName2(param){
+        /* maybe a return statement or whatever it is doing */
+        }
+        return (
+        /* this is where the data for the component is put together in what you actually want to be rendered using your classic html*/
+        )}
+        const mapStateToProps = state => {
+          return {
+             dataName: state.dataToPass
+          }
+        }
+        const mapDispatchToProps = dispatch =>{
+            return {
+                getSomething: () => dispatch(getSomething()),
+            }
+        }
+    export default connect(mapStateToProps,mapDispatchToProps)(ComponentName)
 
-if (document.getElementById('component-name')) {
-    const element = document.getElementById('component-name')
-    const props = Object.assign({}, element.dataset )
-    ReactDOM.render(<ComponentName {...props} />, element);
-}`
+    if (document.getElementById('component-name')) {
+        const element = document.getElementById('component-name')
+        const props = Object.assign({}, element.dataset )
+        ReactDOM.render(<ComponentName {...props} />, element);
+    }`
+
 So while the return and variables might be straight forward, what is this portion at the bottom? the mapStateToProps and mapStateToDispatch and the export default connect line are all aspects of redux and passing variables to and from the database which is described in detail in our Redux Section. 
 
 As for the section "if (document.getElementById('component-name'))" and so on, this is how we actually render the component. This is also described in the "Using React Components with Laravel Views" Section of the Wiki. 
