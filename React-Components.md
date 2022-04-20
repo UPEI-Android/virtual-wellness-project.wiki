@@ -26,8 +26,9 @@ The following is an example of that in the CreateTreatment component.
 
 The structure is as follows:
 `
-    import .....{}
-    function componentName (props){
+    import Name from Location;
+
+    function componentName (props) {
         /* any declarations of state or variables */
         function internalFunctionName1(param){
         /* maybe a return statement or whatever it is doing */
