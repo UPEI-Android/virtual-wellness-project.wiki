@@ -55,7 +55,7 @@ if (document.getElementById('component-name')) {
     const props = Object.assign({}, element.dataset )
     ReactDOM.render(<ComponentName {...props} />, element);
 }
-'
+`
 So while the return and variables might be straight forward, what is this portion at the bottom? the mapStateToProps and mapStateToDispatch and the export default connect line are all aspects of redux and passing variables to and from the database which is described in detail in our Redux Section. 
 
 As for the section "if (document.getElementById('component-name'))" and so on, this is how we actually render the component. This is also described in the "Using React Components with Laravel Views" Section of the Wiki. 
