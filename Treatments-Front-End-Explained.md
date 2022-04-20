@@ -1,0 +1,35 @@
+# Treatment Pages
+There are essentially three aspects of the treatment aspect of the Virtual Wellness App: the index of treatments, create treatment form, and show individual treatment page. These three aspects are represented in laravel blade views in the views folder under treatmentViews.
+
+## Index of Treatments
+<img width="1072" alt="Screenshot 2022-04-19 at 9 43 36 PM" src="https://user-images.githubusercontent.com/71022432/164124549-c2f8d270-b723-441f-ae3e-917071028179.png">
+This page is a list of the treatments assigned for this specific user. When a patient is logged in they will only be able to see their own treatments. Along the top, there are three filters, All, Active, and Completed. When clicking on these buttons, you are altering the _local_ state of the component and it is showing and filtering the treatments it had pulled from the database upon rendering the page. From here you may also navigate to create treatments on a different page, or delete treatments from the list (there is an edit button for which the code has been commented out as it has not been implemented).
+
+This page is composed of many components - in high level to lower level order:
+* TreatmentOverviewContainer
+* TreatmentOverview
+* TreatmentList
+* NoTreatments
+* TreatmentFilters
+
+The current format of the treatment is a checkbox where you have completed a treatment or not, this implements the treatments table in the database, but NOT the rules database. The intention was to implement the treatment rules, but due to a lack of time this was left out. As it stands, the treatment is_completed value is either a 0 or 1, but once the treatment rules are implemented (see create treatment for a better visual), is_completed represents how many treatments are done out of max_occurences (in the rules table). So this checkmark system would have to change to a button system, where the button would increase the value of is_completed until it reached the value of max_occurences. This could be displayed as a progress bar showing 2/7 alongside for example(is_completed/max_occurences).
+
+###TreatmentOverviewContainer
+This component is the overall parent component, which actually means it is quite simple, due to redux, this container has to exist, and so the only thing you will find in this component is the TreatmentOverview component.
+
+###TreatmentOverview
+This component is still quite top level, it renders the container which is the rectangular shape you will see on the screen which will hold further information on the page. This is where we must check if there are any treatments in the list, if there are, the list is rendered, if not the NoTreatment component is rendered.
+
+###NoTreatment
+This is quite a simple component as it renders an SVG and a line to indicate to the user to add a treatment.
+
+###TreatmentList
+This is the crux of the treatment index
+
+## Create Treatment
+<img width="1142" alt="Screenshot 2022-04-19 at 9 42 40 PM" src="https://user-images.githubusercontent.com/71022432/164124147-3d5d4e9d-2359-4118-9979-fff4f1ed3032.png">
+
+## Show Treatment
+<img width="1090" alt="Screenshot 2022-04-19 at 9 43 44 PM" src="https://user-images.githubusercontent.com/71022432/164124368-17543876-6eae-427b-b250-1cf6c73b5dc9.png">
+
+## Edit Treatment - To Be Implemented
