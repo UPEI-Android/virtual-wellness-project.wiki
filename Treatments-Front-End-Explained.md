@@ -34,6 +34,16 @@ This component is the button group for our three filters. It allows us to click 
 ## Create Treatment
 <img width="1142" alt="Screenshot 2022-04-19 at 9 42 40 PM" src="https://user-images.githubusercontent.com/71022432/164124147-3d5d4e9d-2359-4118-9979-fff4f1ed3032.png">
 
+This is the view where a user would create a treatment to be added to the database under their id. This would then be visible in the list.
+
+This form has two components:
+* CreateTreatmentContainer
+* CreateTreatment
+
+The container is rendered in the blade view in the views folder as it holds the non-container component. 
+
+This form has 2 important aspects to it. You can get a better understanding of this by viewing the database tables. A treatment is composed of "treatment" and "rules". The treatment is the name and description and such, and the is_completed value mentioned previously. The way it has been implemented currently only sets these treatment values to the database (not the rules). The dropdowns, input boxes and such have been created in the form, but they are basically not connected to anything. This is an aspect of the project you will have to implement. The redux management has already been created for the rules, and so if you follow a similar pattern to the treatments redux formatting, you should be able to implement the execution of the rules aspect of the form. Again, as it stands **the inputs pertaining to rules will not record to the database**.
+
 ## Show Treatment
 <img width="1090" alt="Screenshot 2022-04-19 at 9 43 44 PM" src="https://user-images.githubusercontent.com/71022432/164124368-17543876-6eae-427b-b250-1cf6c73b5dc9.png">
 
