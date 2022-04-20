@@ -14,17 +14,22 @@ This page is composed of many components - in high level to lower level order:
 
 The current format of the treatment is a checkbox where you have completed a treatment or not, this implements the treatments table in the database, but NOT the rules database. The intention was to implement the treatment rules, but due to a lack of time this was left out. As it stands, the treatment is_completed value is either a 0 or 1, but once the treatment rules are implemented (see create treatment for a better visual), is_completed represents how many treatments are done out of max_occurences (in the rules table). So this checkmark system would have to change to a button system, where the button would increase the value of is_completed until it reached the value of max_occurences. This could be displayed as a progress bar showing 2/7 alongside for example(is_completed/max_occurences).
 
-###TreatmentOverviewContainer
+### TreatmentOverviewContainer
 This component is the overall parent component, which actually means it is quite simple, due to redux, this container has to exist, and so the only thing you will find in this component is the TreatmentOverview component.
 
-###TreatmentOverview
-This component is still quite top level, it renders the container which is the rectangular shape you will see on the screen which will hold further information on the page. This is where we must check if there are any treatments in the list, if there are, the list is rendered, if not the NoTreatment component is rendered.
+### TreatmentOverview
+This component is still quite top level, it renders the container which is the rectangular shape you will see on the screen which will hold further information on the page. This is where we must check if there are any treatments in the list, if there are, the list is rendered, if not the NoTreatment component is rendered. This has a number of functions within it that were previously used but are not longer used, they are left as a reference in case they provide useful in future use.
 
-###NoTreatment
+### NoTreatment
 This is quite a simple component as it renders an SVG and a line to indicate to the user to add a treatment.
 
-###TreatmentList
-This is the crux of the treatment index
+### TreatmentList
+This is the crux of the treatment index. Here we are able to delete treatments also referenced as "todos" and filter them according to our three filters "all, active, completed". Essentially though, the treatment list, maps through the array of treatments pulled from the database and shows the treatments based on the filter selected, the default of which is "all". Each treatment list item is a link to the individual treatment, the link is created by passing the treatment's id.
+
+This contains a deleteToDo function and the todosFiltered function. These are the two items that require that we have a local state. Initially when set up, the user had to refresh the page after checking off, deleting a treatment, or adjusting the filter, the local state ensures that we don't need to do this. There may be a simpler way to do this. Reloading the page with a command after does not work on the deployed version as it reloads at the same time it is retrieving data. 
+
+### TreatmentFilters
+This component is the button group for our three filters. It allows us to click the button and set the filter. Three items are passed as parameters (props) the filter, the setFilter method, and the list of all of the treatments for the user.
 
 ## Create Treatment
 <img width="1142" alt="Screenshot 2022-04-19 at 9 42 40 PM" src="https://user-images.githubusercontent.com/71022432/164124147-3d5d4e9d-2359-4118-9979-fff4f1ed3032.png">
