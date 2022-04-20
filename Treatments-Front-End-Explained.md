@@ -1,5 +1,5 @@
 # Treatment Pages
-There are essentially three aspects of the treatment aspect of the Virtual Wellness App: the index of treatments, create treatment form, and show individual treatment page. These three aspects are represented in laravel blade views in the views folder under treatmentViews.
+There are essentially three aspects of the treatment aspect of the Virtual Wellness App: the index of treatments, create treatment form, and show individual treatment page. These three aspects are represented in laravel blade views in the views folder under treatmentViews. These views help to control what type of user and their privilege is accessing the page. Each view is also an extension of the general layout, which includes the side bar and top navigation. If you wish to create more views you may follow the same format of extension.
 
 ## Index of Treatments
 <img width="1072" alt="Screenshot 2022-04-19 at 9 43 36 PM" src="https://user-images.githubusercontent.com/71022432/164124549-c2f8d270-b723-441f-ae3e-917071028179.png">
@@ -44,7 +44,26 @@ The container is rendered in the blade view in the views folder as it holds the 
 
 This form has 2 important aspects to it. You can get a better understanding of this by viewing the database tables. A treatment is composed of "treatment" and "rules". The treatment is the name and description and such, and the is_completed value mentioned previously. The way it has been implemented currently only sets these treatment values to the database (not the rules). The dropdowns, input boxes and such have been created in the form, but they are basically not connected to anything. This is an aspect of the project you will have to implement. The redux management has already been created for the rules, and so if you follow a similar pattern to the treatments redux formatting, you should be able to implement the execution of the rules aspect of the form. Again, as it stands **the inputs pertaining to rules will not record to the database**.
 
+This form does not currently have validation of the values, this will need to be implemented to ensure erroneous values are not entered into the form such as empty fields, or special symbols etc.
+
 ## Show Treatment
 <img width="1090" alt="Screenshot 2022-04-19 at 9 43 44 PM" src="https://user-images.githubusercontent.com/71022432/164124368-17543876-6eae-427b-b250-1cf6c73b5dc9.png">
 
+This view contains:
+* TreatmentContainer
+* Treatment
+
+The container holds the treatment because of the redux setup as mentioned previously. The treatment component is passed the id of the treatment that we wish to render. 
+
+This is the view you will see when a user clicks on a treatment within the list, or by entering the url directly including the treatment id. This is a very simple version with just the name and description as is a part of the treatment table of the database. This could definitely be expanded upon to include the associated rules and and further visuals you might find useful. 
+
 ## Edit Treatment - To Be Implemented
+This has not yet been implemented but has been generally set up to be implemented.
+
+There will be two components:
+* EditTreatmentContainer
+* EditTreatment
+
+Currently the EditTreatment component is just a copy of the createTreatment component without the local state additions. What this _should_ do, is pull up the treatment and its rules from the database and have them in the form already. There should be a button to save changes, instead of creating a treatment, and the new values would overwrite those in the database. There should be validation of the values entered. The redux side is set up to save/edit values as well, and so the implementation really just needs to be done on the view/component side. 
+
+There is an edit button that goes alongside the delete button, it is currently commented out in the TreatmentList component. It must be uncommented and a function must be created to access this edit treatment form through the button.  
