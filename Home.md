@@ -17,13 +17,17 @@ Laravel uses the Model-View-Controller Design Pattern, for which you can read mo
 
 
 ### Database
+The database migrations can be found in database/migrations. Each migration file represents a different table in the database. Each file describes the different columns of data that are added, their respective datatypes and the relationships that exist between different tables. 
 
 ### Models
-
+The data models can be found in the folder app/models. The user models contain information about the relationships that different data objects have with one another. For example the fact that a treatment needs to be assigned to a user is described in the model. 
 ### Controllers
 
 ### Routes
-
+**API** API routes links to resources where data is stored and manipulated. Each API route refers to a different function within one of the controllers. The API routes are protected xcrf tokens and sanctum authorization. Documentation on both of those processes can be found in the Laravel documentation:
+Sanctum: https://laravel.com/docs/9.x/sanctum#main-content
+xcrf token: https://laravel.com/docs/9.x/csrf#csrf-x-xsrf-token
+**Web** The web routes are listed in the routes/web.php file. Each route stipulates the url and the controller function that will return the connected view.  
 ### Views
 Views in the form of blade.php files. These files allow us to render what is on the page using react components and control access to a page based on auth. You will notice that many of the views "extend layout" this allows us to have the same background, sidebar and topnav on every page. You will find this in the layouts folder of views. The Sidebar and NavItem components are rendered here.
 
