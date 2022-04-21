@@ -22,6 +22,8 @@ Laravel uses the Model-View-Controller Design Pattern, for which you can read mo
 
 ### Controllers
 
+### Routes
+
 ### Views
 Views in the form of blade.php files. These files allow us to render what is on the page using react components and control access to a page based on auth. You will notice that many of the views "extend layout" this allows us to have the same background, sidebar and topnav on every page. You will find this in the layouts folder of views. The Sidebar and NavItem components are rendered here.
 
