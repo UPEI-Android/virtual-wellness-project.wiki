@@ -1,6 +1,4 @@
-# Virtual Wellness App Documentation
-
-### But first, a note...
+#But first, a note...
 
 Documentation regarding deployment and management can be found here: https://github.com/The-NinToaster/virtual-wellness-project/wiki
 
