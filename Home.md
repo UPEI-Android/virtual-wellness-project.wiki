@@ -24,10 +24,13 @@ The data models can be found in the folder app/models. The user models contain i
 ### Controllers
 
 ### Routes
-**API** API routes links to resources where data is stored and manipulated. Each API route refers to a different function within one of the controllers. The API routes are protected xcrf tokens and sanctum authorization. Documentation on both of those processes can be found in the Laravel documentation:
+**API**: API routes links to resources where data is stored and manipulated. Each API route refers to a different function within one of the controllers. The API routes are protected xcrf tokens and sanctum authorization. Documentation on both of those processes can be found in the Laravel documentation.
+
 Sanctum: https://laravel.com/docs/9.x/sanctum#main-content
+
 xcrf token: https://laravel.com/docs/9.x/csrf#csrf-x-xsrf-token
-**Web** The web routes are listed in the routes/web.php file. Each route stipulates the url and the controller function that will return the connected view.  
+
+**Web**: The web routes are listed in the routes/web.php file. Each route stipulates the url and the controller function that will return the connected view.  
 ### Views
 Views in the form of blade.php files. These files allow us to render what is on the page using react components and control access to a page based on auth. You will notice that many of the views "extend layout" this allows us to have the same background, sidebar and topnav on every page. You will find this in the layouts folder of views. The Sidebar and NavItem components are rendered here.
 
