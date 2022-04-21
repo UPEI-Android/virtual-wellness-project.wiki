@@ -10,8 +10,8 @@ Our team was able to set up the site with a user and admin system. A user can lo
 ## Architecture
 Laravel was used for the backend while React was used for the front end. This image provides an overview of how they interact. The Database, Models, Controllers, and Views are part of the Laravel Framework, while the components (in orange/grey) are part of the React front end.
 
-Laravel uses the Model-View-Controller Design Pattern, for which you can read more about here:
-https://towardsdatascience.com/everything-you-need-to-know-about-mvc-architecture-3c827930b4c1#:~:text=%2DMVC%20is%20an%20architectural%20pattern,the%20view%20whenever%20data%20changes. 
+Laravel uses the Model-View-Controller Design Pattern, for which you can read more about [here](https://towardsdatascience.com/everything-you-need-to-know-about-mvc-architecture-3c827930b4c1#:~:text=%2DMVC%20is%20an%20architectural%20pattern,the%20view%20whenever%20data%20changes).
+ 
 
 ![arch](https://user-images.githubusercontent.com/71022432/164471634-fde90ea7-d478-4b3b-8ee7-26064f34d4c7.png)
 
