@@ -10,7 +10,8 @@ Our team was able to set up the site with a user and admin system. A user can lo
 ## Architecture
 Laravel was used for the backend while React was used for the front end. This image provides an overview of how they interact. The Database, Models, Controllers, and Views are part of the Laravel Framework, while the components (in orange/grey) are part of the React front end. 
 
-![arch](https://user-images.githubusercontent.com/71022432/164470354-a3b22d2a-4f44-48e3-b6df-66030d5bb097.png)
+![arch](https://user-images.githubusercontent.com/71022432/164471634-fde90ea7-d478-4b3b-8ee7-26064f34d4c7.png)
+
 
 ### Database
 
