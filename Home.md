@@ -1,1 +1,10 @@
 Welcome to the virtual-wellness-project wiki!
+
+## General Overview
+
+The virtual wellness app is meant to be a system that can be used by health care providers at clinics with their patients. The main idea is that Health care providers would be able to assign treatments to their patients, and the patients would be able to log in and track their treatment plan, what they have completed and what they have to do. The long term goals of this project were to gamify it, maybe add a points system or badges to earn, in order to motivate the users to progress in their plans. There is also room to add fitness trackers to aid in tracking progress. Eventually, the admin should be able to download data from the databases regarding patient use. The platform should also adhere to Canadian guidelines for storing health data. Overall, it should be an easy to use, expandable system for patients of all ages and technical abilities.
+
+## What We Achieved
+Our team was able to set up the site with a user and admin system. A user can login to their page, where  details regarding their health are recorded in their profile. They have a treatments page, showing a list of their treatments, where they can see further details for individual treatments or add new ones. The admin user has the added privilege of being able to see the treatments for users, and add treatments on their behalf. 
+
+
