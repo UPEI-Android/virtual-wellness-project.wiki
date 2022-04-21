@@ -7,4 +7,18 @@ The virtual wellness app is meant to be a system that can be used by health care
 ## What We Achieved
 Our team was able to set up the site with a user and admin system. A user can login to their page, where  details regarding their health are recorded in their profile. They have a treatments page, showing a list of their treatments, where they can see further details for individual treatments or add new ones. The admin user has the added privilege of being able to see the treatments for users, and add treatments on their behalf. There is also an email notification setup to send out emails when a treatment is due to be complete.
 
+## Architecture
+![arch](https://user-images.githubusercontent.com/71022432/164470354-a3b22d2a-4f44-48e3-b6df-66030d5bb097.png)
+
+### Database
+
+### Models
+
+### Controllers
+
+### Views
+
+### Components
+**orange container with embedded components listed in grey**
+
 
