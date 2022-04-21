@@ -19,4 +19,7 @@ Editing the user's data is done through the Edit User Profile page that is acces
 
 
 # Admin User Controls
-The admin user controls can be accessed by the admin user (ie Dr Montelpare) when they enter their own User Profile page. A button labelled 'admin' exists only for the admin user. When they click that button they will be moved to a page with a list of all users. Beside each user there are two buttons: **Delete** and **Assign** **Treatment**. Clicking the delete button will delete that user, this action is not reversible. Clicking the Assign Treatment button will take the admin to a page similar where they can fill in the details of a treatment which will be assigned to the selected user. The selected user will then be able to see the newly added treatments when they login and visit their treatment page. 
+The admin user controls can be accessed by the admin user (ie Dr Montelpare) when they enter their own User Profile page. A button labelled 'admin' exists only for the admin user. When they click that button they will be moved to a page with a list of all users. Beside each user there are two buttons: **Delete** and **Assign** **Treatment**. Clicking the delete button will delete that user, this action is not reversible. Clicking the Assign Treatment button will take the admin to a page similar where they can fill in the details of a treatment which will be assigned to the selected user. The selected user will then be able to see the newly added treatments when they login and visit their treatment page. Below is a example image of the UserList admin page.
+
+![Screen Shot 2022-04-21 at 4 42 51 PM](https://user-images.githubusercontent.com/43118472/164540450-0959039c-766d-41b6-abea-23eb82fb4ddd.png)
+
