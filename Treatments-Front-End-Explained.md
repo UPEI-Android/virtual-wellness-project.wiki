@@ -1,9 +1,10 @@
 # Treatment Pages
-There are essentially three aspects of the treatment aspect of the Virtual Wellness App: the index of treatments, create treatment form, and show individual treatment page. These three aspects are represented in laravel blade views in the views folder under treatmentViews. These views help to control what type of user and their privilege is accessing the page. Each view is also an extension of the general layout, which includes the side bar and top navigation. If you wish to create more views you may follow the same format of extension.
+There are essentially three pieces of the treatment aspect of the Virtual Wellness App: the index of treatments, create treatment form, and show individual treatment page. These three pieces are represented in laravel blade views which can be found in the views folder under treatmentViews. These views help to control what type of user has the correct privileges to access the page. Each view is also an extension of the general layout, which includes the side bar and top navigation. If you wish to create more views you may follow the same extension format.
 
 ## Index of Treatments
 <img width="1072" alt="Screenshot 2022-04-19 at 9 43 36 PM" src="https://user-images.githubusercontent.com/71022432/164124549-c2f8d270-b723-441f-ae3e-917071028179.png">
-This page is a list of the treatments assigned for this specific user. When a patient is logged in they will only be able to see their own treatments. Along the top, there are three filters, All, Active, and Completed. When clicking on these buttons, you are altering the _local_ state of the component and it is showing and filtering the treatments it had pulled from the database upon rendering the page. From here you may also navigate to create treatments on a different page, or delete treatments from the list (there is an edit button for which the code has been commented out as it has not been implemented).
+
+The above page is a list of the treatments assigned for this specific user. When a patient is logged in they will only be able to see their own treatments. Along the top, there are three filters, All, Active, and Completed. When clicking on these buttons, you are altering the _local_ state of the component and it is showing and filtering the treatments it had pulled from the database upon rendering the page. From here you may also navigate to create treatments on a different page, or delete treatments from the list (there is an edit button for which the code has been commented out as it has not been implemented).
 
 This page is composed of many components - in high level to lower level order:
 * TreatmentOverviewContainer
@@ -18,13 +19,13 @@ The current format of the treatment is a checkbox where you have completed a tre
 This component is the overall parent component, which actually means it is quite simple, due to redux, this container has to exist, and so the only thing you will find in this component is the TreatmentOverview component.
 
 ### TreatmentOverview
-This component is still quite top level, it renders the container which is the rectangular shape you will see on the screen which will hold further information on the page. This is where we must check if there are any treatments in the list, if there are, the list is rendered, if not the NoTreatment component is rendered. This has a number of functions within it that were previously used but are not longer used, they are left as a reference in case they provide useful in future use.
+This component is still high level, it renders the container which is the rectangular shape you will see on the screen which will hold further information on the page. This is where we must check if there are any treatments in the list, if there are, the list is rendered, if not the NoTreatment component is rendered. This has a number of functions within it that were previously used but are no longer used, they are left as a reference in case they prove useful for future use.
 
 ### NoTreatment
-This is quite a simple component as it renders an SVG and a line to indicate to the user to add a treatment.
+This is a simple component as it renders an SVG and a line to indicate to the user to add a treatment.
 
 ### TreatmentList
-This is the crux of the treatment index. Here we are able to delete treatments also referenced as "todos" and filter them according to our three filters "all, active, completed". Essentially though, the treatment list, maps through the array of treatments pulled from the database and shows the treatments based on the filter selected, the default of which is "all". Each treatment list item is a link to the individual treatment, the link is created by passing the treatment's id.
+This is the most important part of the treatment index. Here we are able to delete treatments also referenced as "todos" and filter them according to our three filters "all, active, completed". Essentially though, the treatment list, maps through the array of treatments pulled from the database and shows the treatments based on the filter selected, the default of which is "all". Each treatment list item is a link to the individual treatment, the link is created by passing the selected treatment's id.
 
 This contains a deleteToDo function and the todosFiltered function. These are the two items that require that we have a local state. Initially when set up, the user had to refresh the page after checking off, deleting a treatment, or adjusting the filter, the local state ensures that we don't need to do this. There may be a simpler way to do this. Reloading the page with a command after does not work on the deployed version as it reloads at the same time it is retrieving data. 
 
@@ -53,7 +54,7 @@ This view contains:
 * TreatmentContainer
 * Treatment
 
-The container holds the treatment because of the redux setup as mentioned previously. The treatment component is passed the id of the treatment that we wish to render. 
+The container holds the treatment because of the redux setup as mentioned previously. The treatment component is passed the id of the treatment that is requested to render. 
 
 This is the view you will see when a user clicks on a treatment within the list, or by entering the url directly including the treatment id. This is a very simple version with just the name and description as is a part of the treatment table of the database. This could definitely be expanded upon to include the associated rules and and further visuals you might find useful. 
 
