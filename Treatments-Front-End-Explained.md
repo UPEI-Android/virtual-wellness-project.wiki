@@ -22,7 +22,7 @@ This component is the overall parent component, which actually means it is quite
 This component is still high level, it renders the container which is the rectangular shape you will see on the screen which will hold further information on the page. This is where we must check if there are any treatments in the list, if there are, the list is rendered, if not the NoTreatment component is rendered. This has a number of functions within it that were previously used but are no longer used, they are left as a reference in case they prove useful for future use.
 
 ### NoTreatment
-This is a simple component as it renders an SVG and a line to indicate to the user to add a treatment.
+This is a simple component as it renders an SVG file and a line to indicate to the user to add a treatment.
 
 ### TreatmentList
 This is the most important part of the treatment index. Here we are able to delete treatments also referenced as "todos" and filter them according to our three filters "all, active, completed". Essentially though, the treatment list, maps through the array of treatments pulled from the database and shows the treatments based on the filter selected, the default of which is "all". Each treatment list item is a link to the individual treatment, the link is created by passing the selected treatment's id.
